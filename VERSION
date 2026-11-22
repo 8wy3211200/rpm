@@ -1,6 +1,6 @@
-version: 2026-11-23 rev5通用版
+version: 2026-11-23 rev6通用版
 branch: main
 path: SKILL.md
-file_sha256: 6d83e02c1a4e2f71ffc7b29029aaf1efa316214a0686388dd3225fb1e2505c80
-body_sha256: 5e1250550bba7e989f476029dd0ac7a01d71ee38d04ebbb7b3ecbdd95ced24ca
+file_sha256: d1a852dfcd15ec047e5bbfe8f90d03f24520e8d052ae2a4d1c208ac4c7cef2ab
+body_sha256: acbbac93acaaabd6c335f40479bac2c14620f53c0108e5d5501356677723bc9f
 body_sha256_note: 正文指 YAML front matter 结束分隔线之后、去掉开头一个换行的 UTF-8 字节
