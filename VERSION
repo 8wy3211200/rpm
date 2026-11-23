@@ -1,6 +1,7 @@
-version: 2026-11-23 rev8通用版
+version: 2026-11-23 rev9通用版
 branch: main
 path: SKILL.md
-file_sha256: e781ae040d13607ddbfd925f13e5314f33f240312abfca3c50c08200e2c73d92
-body_sha256: 9b35c16b9f7e12d7fe05704922a17a54e4a153242982d01d066b282bbdc506a1
-body_sha256_note: 正文指 YAML front matter 结束分隔线之后、去掉开头一个换行的 UTF-8 字节
+file_sha256: a6b8c2f5edf953153d396227df5f1133b0a5ad3258bcc0f457ffc45437eaab5e
+body_sha256: d8ac2e2efb3985639f4475776c757c50bad05c3ffdc832f6a4567e05ed91a7e6
+file_sha256_note: 主核验。对 SKILL.md 的全部原始字节计算 sha256。
+body_sha256_note: 次核验。将文件按 UTF-8 解码，用分隔串 "---\n" 切成三段，取第三段；若该段以一个 "\n" 开头，只去掉这一个换行，再按 UTF-8 编码后计算 sha256。
