@@ -1,7 +1,7 @@
-version: 2026-12-09 rev13通用版
+version: 2026-12-09 rev14通用版
 branch: main
 path: SKILL.md
-file_sha256: ec7fd84120be62992e45589d8033c53372be29b6c7e1b5844028c88c0fdbb6d2
-body_sha256: 41ada27573d1b01f9cbff8014d4fd2d75053098deb014d35be2d6e0052defd26
+file_sha256: 77732767affdf6519a2200d5d2477bb9d927ad316d9b18b89b3cc380ed763aa0
+body_sha256: 852ff85676b2763c369a55233be59526be67a28a79e3f7db5b7fc3d345deca3e
 file_sha256_note: 主核验。对 SKILL.md 的全部原始字节计算 sha256。
 body_sha256_note: 次核验。将文件按 UTF-8 解码，用分隔串 "---\n" 切成三段，取第三段；若该段以一个 "\n" 开头，只去掉这一个换行，再按 UTF-8 编码后计算 sha256。
